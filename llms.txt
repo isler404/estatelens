@@ -13,8 +13,8 @@ Facts:
 
 ## Pages
 
-- [Home, features and support questions](https://isler404.github.io/estatelens/)
-- [Privacy policy](https://isler404.github.io/estatelens/privacy.html)
+- [Home, features and support questions](https://nebrova.com/apps/estatelens/)
+- [Privacy policy](https://nebrova.com/apps/estatelens/privacy/)
 - [Free estate inventory template, CSV](https://isler404.github.io/estatelens/estate-inventory-template.csv)
 - [Deutsch](https://isler404.github.io/estatelens/de/)
 - [Français](https://isler404.github.io/estatelens/fr/)
@@ -22,9 +22,9 @@ Facts:
 
 ## Guides
 
-- [How to inventory a parent's house, room by room](https://isler404.github.io/estatelens/guides/inventory-parents-house/): A six-step way to photograph, identify, value and sort the contents of an inherited house, with a free spreadsheet template.
-- [How to find and read a maker's mark on silver, china and furniture](https://isler404.github.io/estatelens/guides/makers-marks/): Where marks hide, what sterling, 925, EPNS, Nippon, Made in Occupied Japan and British hallmarks tell you, and how to photograph a mark so it can be read.
-- [How to check what an antique really sells for](https://isler404.github.io/estatelens/guides/check-sold-prices/): Asking prices mislead. How to find sold prices on eBay and in auction archives, compare like with like, and turn them into a fair range.
-- [What to check before you donate or throw things away](https://isler404.github.io/estatelens/guides/before-you-donate/): The objects in an ordinary house that are most often given away by mistake, and the quick check for each one.
-- [Estimate or appraisal: which one do you need?](https://isler404.github.io/estatelens/guides/estimate-or-appraisal/): An app or online estimate is fine for sorting and selling. Insurance, estate tax and valuable single pieces need a qualified appraiser. Here is where the line is.
-- [Antique identifier apps for iPhone compared (December 2026)](https://isler404.github.io/estatelens/guides/antique-identifier-apps/): Curio, Relic, AntiqSnap, Zophi, WorthPoint, Home Contents and EstateLens side by side: App Store ratings, prices and what each one is for. Written by the maker of EstateLens.
+- [How to inventory a parent's house, room by room](https://nebrova.com/apps/estatelens/guides/inventory-parents-house/): A six-step way to photograph, identify, value and sort the contents of an inherited house, with a free spreadsheet template.
+- [How to find and read a maker's mark on silver, china and furniture](https://nebrova.com/apps/estatelens/guides/makers-marks/): Where marks hide, what sterling, 925, EPNS, Nippon, Made in Occupied Japan and British hallmarks tell you, and how to photograph a mark so it can be read.
+- [How to check what an antique really sells for](https://nebrova.com/apps/estatelens/guides/check-sold-prices/): Asking prices mislead. How to find sold prices on eBay and in auction archives, compare like with like, and turn them into a fair range.
+- [What to check before you donate or throw things away](https://nebrova.com/apps/estatelens/guides/before-you-donate/): The objects in an ordinary house that are most often given away by mistake, and the quick check for each one.
+- [Estimate or appraisal: which one do you need?](https://nebrova.com/apps/estatelens/guides/estimate-or-appraisal/): An app or online estimate is fine for sorting and selling. Insurance, estate tax and valuable single pieces need a qualified appraiser. Here is where the line is.
+- [Antique identifier apps for iPhone compared (December 2026)](https://nebrova.com/apps/estatelens/guides/antique-identifier-apps/): Curio, Relic, AntiqSnap, Zophi, WorthPoint, Home Contents and EstateLens side by side: App Store ratings, prices and what each one is for. Written by the maker of EstateLens.
